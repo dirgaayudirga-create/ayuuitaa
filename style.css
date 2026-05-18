@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #a855f7,
+        #ec4899
+    );
+
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(
+        90deg,
+        #9333ea,
+        #ec4899
+    );
+
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* BIODATA */
+
+.biodata{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: rgba(255,255,255,0.9);
+
+    backdrop-filter: blur(5px);
+
+    margin: 20px;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.biodata img{
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 5px solid #ec4899;
+}
+
+.bio p{
+    margin-top: 10px;
+}
+
+.deskripsi{
+    margin-top: 15px;
+}
+
+/* BUTTON */
+
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+
+    background: linear-gradient(
+        90deg,
+        #9333ea,
+        #ec4899
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+/* HOBI */
+
+.hobi{
+    background: rgba(255,255,255,0.9);
+
+    backdrop-filter: blur(5px);
+
+    margin: 20px;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hobi ul{
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.hobi li{
+    margin-bottom: 10px;
+}
+
+/* GALERI */
+
+.galeri{
+    background: rgba(255,255,255,0.9);
+
+    backdrop-filter: blur(5px);
+
+    margin: 20px;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.gallery{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+
+    justify-content: center;
+}
+
+.gallery img{
+    width: 300px;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background: linear-gradient(
+        90deg,
+        #9333ea,
+        #ec4899
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
